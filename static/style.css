@@ -1,0 +1,198 @@
+/* ==========================================
+   Google Font
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   Global
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+/* ==========================================
+   Card
+========================================== */
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    max-width:1100px;
+
+    width:100%;
+
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.card-header{
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:30px;
+
+}
+
+.card-header h2{
+
+    font-weight:700;
+
+}
+
+.card-header p{
+
+    margin-top:10px;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   Body
+========================================== */
+
+.card-body{
+
+    padding:35px;
+
+}
+
+/* ==========================================
+   Labels
+========================================== */
+
+label{
+
+    font-weight:600;
+
+    margin-bottom:6px;
+
+}
+
+/* ==========================================
+   Inputs
+========================================== */
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+    padding:10px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 8px rgba(13,110,253,.25);
+
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.btn{
+
+    border-radius:50px;
+
+    padding:12px 35px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   Result Card
+========================================== */
+
+.result-card{
+
+    margin-top:40px;
+
+    background:#e8f7ee;
+
+    border-left:8px solid #198754;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+.result-card h3{
+
+    font-weight:700;
+
+    color:#198754;
+
+}
+
+.result-card h5{
+
+    margin-top:10px;
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+    .card-body{
+
+        padding:20px;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+}
